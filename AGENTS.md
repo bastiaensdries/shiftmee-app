@@ -9,7 +9,7 @@ De backend-repo staat naast deze map:
 - `../shiftmee-backend/docs/scope.md`: wat we bouwen en wat **niet**
 - `../shiftmee-backend/docs/api.md`: endpoints en JSON
 - `../shiftmee-backend/docs/class-diagram.md`: velden, en in deel 9 de klassen van de app
-- het GitHub-issue waaraan je werkt
+- de taak zelf: een GitHub-issue of een bestand in `docs/taken`
 
 Vind je die map niet? Vraag de student om shiftmee-backend ernaast te clonen. Verzin geen endpoints of velden.
 
@@ -36,7 +36,13 @@ In `lib/`:
 
 ## Testen
 
-Een taak is klaar als dit slaagt (werkt zodra het Flutter-project er staat):
+Schrijf eerst de test, laat ze falen, schrijf dan de code.
+
+- `models`: `fromJson` met de voorbeelden uit `api.md`, ook met lege (`null`) velden.
+- `services`: met `MockClient` uit het `http`-package; juiste URL en header, en gedrag bij een foutcode.
+- `screens`: widgettests voor laden, fout, geen resultaten en gewone inhoud. Bij kandidaturen ook het verschil tussen vrijwilliger en organisator.
+
+De snelle tests en de volledige controle zijn hier hetzelfde. Een taak is klaar als dit slaagt (werkt zodra taak 01 klaar is):
 
 ```
 dart format .
@@ -46,9 +52,14 @@ flutter test
 
 ## Niet doen
 
+- Geen tests uitschakelen of waarschuwingen verbergen.
 - Geen sleutels of wachtwoorden committen, ook geen client secret van Google.
 - De API niet aanpassen of omzeilen. Klopt er iets niet, meld het dan.
 - Niet rechtstreeks op `main` werken.
+
+## Werkwijze
+
+Voor de student: `start-taak` begint of hervat een taak, `handover` draagt ze over. Beide staan in `.claude/skills`. In Claude Code typ je `/start-taak`, in OpenCode vermeld je `@start-taak`.
 
 ## Na elke taak
 
