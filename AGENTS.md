@@ -8,13 +8,14 @@ De backend-repo staat naast deze map:
 
 - `../shiftmee-backend/docs/scope.md`: wat we bouwen en wat **niet**
 - `../shiftmee-backend/docs/api.md`: endpoints en JSON
+- `../shiftmee-backend/docs/class-diagram.md`: velden, en in deel 9 de klassen van de app
 - het GitHub-issue waaraan je werkt
 
 Vind je die map niet? Vraag de student om shiftmee-backend ernaast te clonen. Verzin geen endpoints of velden.
 
 ## Belangrijkste regel
 
-Hou de app eenvoudig: vier schermen, meer niet. Geen extra schermen, animaties of packages zonder het eerst te vragen.
+Hou de app eenvoudig: vijf schermen, meer niet. Geen extra schermen, animaties of packages zonder het eerst te vragen. `http` en `image_picker` (foto kiezen) mogen.
 
 ## Structuur
 
@@ -30,6 +31,7 @@ In `lib/`:
 - Code, namen en commits in het Engels; teksten in de app in het Nederlands.
 - Het adres van de gateway staat op één plaats en is instelbaar. Let op: vanuit een Android-emulator is `localhost` van de computer `10.0.2.2`.
 - Zolang de backend niet klaar is, geven de services voorbeelddata terug in exact de vorm van `api.md`.
+- Is `imageUrl` leeg? Toon dan een standaardafbeelding. Anders: adres van de gateway + `imageUrl`.
 - Toon bij elk scherm dat data ophaalt: laden, fout en geen resultaten.
 
 ## Testen
